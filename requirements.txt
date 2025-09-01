@@ -1,0 +1,7 @@
+streamlit==1.44.1
+pandas==2.2.3
+scikit-learn
+numpy
+plotly
+seaborn
+pillow
